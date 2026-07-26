@@ -1,0 +1,8 @@
+AITF includes and modifies software from OpenCLIP.
+
+Upstream project: https://github.com/mlfoundations/open_clip
+Upstream version: v3.1.0, commit 8480ac9
+License: MIT; see LICENSE
+
+The OpenCLIP project and its contributors are not responsible for the AITF
+modifications in this repository.

@@ -1,0 +1,42 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+
+# Experiment assets and outputs
+data/
+datasets/
+weights/
+checkpoints/
+logs/
+outputs/
+results/
+wandb/
+features/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.log
+*.jsonl
+*.tar
+*.tar.gz
+*.zip
+
+# Generated media
+generated_images*/
+*.pdf
